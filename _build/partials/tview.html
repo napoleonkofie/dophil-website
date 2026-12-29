@@ -1,0 +1,71 @@
+<div class="tview" data-tview aria-live="polite">
+      <span class="tview__demo">Sample project</span>
+      <div class="tview__top">
+        <div><small data-t-small>Awaiting your order number</small><h3 data-t-title>Your roof, stage by stage</h3></div>
+        <span class="tview__ref" data-t-ref>DRS-••••</span>
+      </div>
+      <div class="build">
+        <svg viewBox="0 0 520 330" aria-hidden="true">
+          <g class="grid">
+            <line x1="0" y1="290" x2="520" y2="290"/><line x1="0" y1="230" x2="520" y2="230"/><line x1="0" y1="170" x2="520" y2="170"/><line x1="0" y1="110" x2="520" y2="110"/><line x1="0" y1="50" x2="520" y2="50"/>
+            <line x1="60" y1="0" x2="60" y2="330"/><line x1="140" y1="0" x2="140" y2="330"/><line x1="220" y1="0" x2="220" y2="330"/><line x1="300" y1="0" x2="300" y2="330"/><line x1="380" y1="0" x2="380" y2="330"/><line x1="460" y1="0" x2="460" y2="330"/>
+          </g>
+          <!-- 0 order received: blueprint -->
+          <g data-s="0" fill="none" stroke="#D9F8CE" stroke-width="1.5" stroke-dasharray="6 6" opacity=".9">
+            <rect x="120" y="190" width="280" height="100"/><path d="M90 192 L430 192 L370 104 L150 104 Z"/>
+          </g>
+          <!-- 1 payment confirmed: walls -->
+          <g data-s="1">
+            <rect x="120" y="190" width="280" height="100" fill="#F1ECE1"/>
+            <rect x="148" y="214" width="56" height="44" rx="2" fill="#3F5A60"/><rect x="316" y="214" width="56" height="44" rx="2" fill="#3F5A60"/>
+            <rect x="240" y="226" width="40" height="64" rx="2" fill="#5B3F2E"/>
+          </g>
+          <!-- 2 in production: trusses -->
+          <g data-s="2" stroke="#9CB7A6" stroke-width="3" fill="none" stroke-linejoin="round">
+            <path d="M90 192 L430 192 M90 192 L150 104 L370 104 L430 192 M150 104 L180 192 M200 104 L220 192 M200 104 L180 192 M260 104 L260 192 M320 104 L300 192 M320 104 L340 192 M370 104 L340 192"/>
+          </g>
+          <!-- 3 awaiting dispatch: sheets -->
+          <g data-s="3">
+            <path d="M90 194 L430 194 L370 104 L150 104 Z" fill="#0C4137"/>
+            <g stroke="#2C6B5C" stroke-width="2">
+              <line x1="160" y1="106" x2="110" y2="192"/><line x1="190" y1="106" x2="160" y2="192"/><line x1="220" y1="106" x2="205" y2="192"/><line x1="250" y1="106" x2="245" y2="192"/><line x1="280" y1="106" x2="285" y2="192"/><line x1="310" y1="106" x2="325" y2="192"/><line x1="340" y1="106" x2="370" y2="192"/><line x1="365" y1="110" x2="412" y2="192"/>
+            </g>
+          </g>
+          <!-- 4 out for delivery: truck -->
+          <g data-s="4" class="truck">
+            <rect x="8" y="246" width="78" height="34" rx="3" fill="#D9F8CE"/><rect x="86" y="256" width="26" height="24" rx="3" fill="#6FB43F"/><rect x="92" y="260" width="12" height="9" rx="1" fill="#0C4137"/>
+            <circle cx="28" cy="284" r="7" fill="#0A1F1A" stroke="#D9F8CE" stroke-width="2"/><circle cx="96" cy="284" r="7" fill="#0A1F1A" stroke="#D9F8CE" stroke-width="2"/>
+            <line x1="4" y1="250" x2="90" y2="250" stroke="#0C4137" stroke-width="3"/>
+          </g>
+          <!-- 5 installed / handed over -->
+          <g data-s="5">
+            <rect x="146" y="98" width="228" height="8" rx="2" fill="#6FB43F"/>
+            <rect x="84" y="190" width="352" height="7" rx="2" fill="#6FB43F"/>
+            <circle cx="452" cy="70" r="30" fill="#6FB43F"/><path d="M439 70 l9 9 l17 -19" fill="none" stroke="#08251F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>
+      </div>
+      <ol class="tsteps" data-t-steps>
+        <li>Order received</li><li>Payment confirmed</li><li>In production</li><li>Awaiting dispatch</li><li>Out for delivery</li><li>Installed / handed over</li>
+      </ol>
+      <div class="tdocs" data-t-docs hidden></div>
+      <div class="tvoice" data-t-voice hidden>
+        <div class="tvoice__bar">
+          <span>Something to tell us about this project?</span>
+          <div class="tvoice__btns">
+            <button type="button" data-voice="concern">Report a concern</button>
+            <button type="button" data-voice="comment">Send a comment</button>
+          </div>
+        </div>
+        <form class="tvoice__form" data-voice-form hidden novalidate>
+          <label for="tvMsg" data-voice-label>Your concern</label>
+          <textarea id="tvMsg" name="msg" rows="3" maxlength="2000" required></textarea>
+          <div class="tvoice__row">
+            <button class="btn btn--mint" type="submit">Send <span class="arr">→</span></button>
+            <button class="tvoice__cancel" type="button" data-voice-cancel>Cancel</button>
+          </div>
+        </form>
+        <p class="tvoice__msg" data-voice-msg role="status"></p>
+      </div>
+      <p class="tview__empty">Your progress appears here as soon as you look up your order.</p>
+    </div>

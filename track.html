@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track My Roof | Dophil Roofing Systems</title>
+<meta name="description" content="Follow your Dophil roof from order to handover. Enter your order or PFI number and the last 4 digits of your phone.">
+<meta name="theme-color" content="#0C4137">
+<!-- Where the DophilOne back office answers. The tracker calls <this>/api/public/track. -->
+<meta name="dophil-one" content="https://one.dophilroofingsystems.com">
+<meta property="og:title" content="Track My Roof | Dophil Roofing Systems">
+<meta property="og:description" content="Follow your Dophil roof from order to handover. Enter your order or PFI number and the last 4 digits of your phone.">
+<meta property="og:image" content="assets/img/aerial-red-roof.jpg">
+<link rel="icon" href="assets/img/logo.png">
+<!-- Plus Jakarta Sans is served from this site, so no font request goes to a third party. -->
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="page-track">
+
+<header class="nav" id="nav">
+  <div class="nav__bar">
+    <a class="nav__logo" href="index.html" aria-label="Dophil Roofing Systems, home">
+      <img class="on-dark" src="assets/img/logo-light.png" alt="Dophil Roofing Systems">
+      <img class="on-light" src="assets/img/logo.png" alt="">
+    </a>
+    <nav class="nav__menu" aria-label="Main">
+      <ul>
+        <li class="has-sub">
+          <a href="about.html" data-nav="about">About</a>
+          <div class="sub">
+            <a href="about.html#story"><strong>Our story</strong><span>Roofing Ghana since 2010</span></a>
+            <a href="about.html#factory"><strong>The factory</strong><span>10+ production lines under one roof</span></a>
+            <a href="about.html#system"><strong>The Dophil Way</strong><span>Five steps, inspection to handover</span></a>
+          </div>
+        </li>
+        <li class="has-sub">
+          <a href="solutions.html" data-nav="solutions">Solutions</a>
+          <div class="sub sub--wide">
+            <a class="sub__card" href="solutions.html#studio"><img src="assets/img/selflock-house.jpg" alt="" loading="lazy"><strong>Roof Studio</strong><span>Try profiles and colours on a house</span></a>
+            <div>
+              <a href="solutions.html#range"><strong>Product range</strong><span>Sheets, tiles, trusses, trims</span></a>
+              <a href="solutions.html#guide"><strong>Which sheet to buy</strong><span>Watch the video guide</span></a>
+              <a href="solutions.html#ecophil"><strong>Ecophil tiles</strong><span>Made from recycled plastic</span></a>
+            </div>
+          </div>
+        </li>
+        <li><a href="projects.html" data-nav="projects">Projects</a></li>
+        <li><a href="pay-later.html" data-nav="pay-later">Roof Now, Pay Later</a></li>
+        <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav__end">
+      <a class="nav__track" href="track.html" data-nav="track" aria-current="page"><i class="dot"></i><span>Track my roof</span></a>
+      <a class="nav__book" href="contact.html">Free inspection <span class="arr">→</span></a>
+      <button class="nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Menu">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="solutions.html">Solutions</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="pay-later.html">Roof Now, Pay Later</a></li>
+    <li><a href="track.html">Track my roof</a></li>
+    <li><a href="game.html">Beat the Rain</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ol>
+  <div class="drawer__foot">
+    <a class="btn btn--mint" href="contact.html">Book free inspection <span class="arr">→</span></a>
+    <p><a href="tel:+233249371945">+233 24 937 1945</a><br>Mempeasem, Trinity Avenue, East Legon</p>
+  </div>
+</nav>
+
+<main>
+
+<section class="dark track-panel">
+  <div class="wrap tracker">
+    <div class="tracker__head">
+      <div>
+        <div class="crumb"><a href="index.html">Home</a><span>/</span><span>Track my roof</span></div>
+        <h1>Follow your roof from coil to completion</h1>
+      </div>
+      <p class="lede">Already a Dophil customer? Enter the order number from your PFI or receipt to see where your roof is right now.</p>
+    </div>
+    <form class="tform" data-tracker novalidate>
+      <div class="tform__top"><p class="tform__k">Step 1 · Your details</p><h2 class="tform__h">Look up your roof</h2></div>
+      <div class="field"><label for="tNum">Order or PFI number</label><input id="tNum" name="num" placeholder="e.g. DRS-2026-00452" autocomplete="off" required></div>
+      <div class="field"><label for="tPhone">Last 4 digits of your phone</label><input id="tPhone" name="phone" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off" required></div>
+      <div class="terr" role="alert"></div>
+      <button class="btn btn--mint" type="submit">Track my roof <span class="arr">→</span></button>
+      <p class="hint">We ask for your phone digits so only you can see your project. <a href="#" data-demo>See a sample project</a></p>
+    </form>
+    <div class="tlink" aria-hidden="true">
+      <svg viewBox="0 0 100 20" preserveAspectRatio="none"><line class="tlink__base" x1="0" y1="10" x2="100" y2="10"/><line class="tlink__flow" x1="0" y1="10" x2="100" y2="10"/></svg>
+      <span class="tlink__node"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+      <i class="tlink__dot"></i><i class="tlink__dot" style="--k:1"></i><i class="tlink__dot" style="--k:2"></i>
+    </div>
+    <div class="tview" data-tview aria-live="polite">
+      <span class="tview__demo">Sample project</span>
+      <div class="tview__top">
+        <div><small data-t-small>Awaiting your order number</small><h3 data-t-title>Your roof, stage by stage</h3></div>
+        <span class="tview__ref" data-t-ref>DRS-••••</span>
+      </div>
+      <div class="build">
+        <svg viewBox="0 0 520 330" aria-hidden="true">
+          <g class="grid">
+            <line x1="0" y1="290" x2="520" y2="290"/><line x1="0" y1="230" x2="520" y2="230"/><line x1="0" y1="170" x2="520" y2="170"/><line x1="0" y1="110" x2="520" y2="110"/><line x1="0" y1="50" x2="520" y2="50"/>
+            <line x1="60" y1="0" x2="60" y2="330"/><line x1="140" y1="0" x2="140" y2="330"/><line x1="220" y1="0" x2="220" y2="330"/><line x1="300" y1="0" x2="300" y2="330"/><line x1="380" y1="0" x2="380" y2="330"/><line x1="460" y1="0" x2="460" y2="330"/>
+          </g>
+          <!-- 0 order received: blueprint -->
+          <g data-s="0" fill="none" stroke="#D9F8CE" stroke-width="1.5" stroke-dasharray="6 6" opacity=".9">
+            <rect x="120" y="190" width="280" height="100"/><path d="M90 192 L430 192 L370 104 L150 104 Z"/>
+          </g>
+          <!-- 1 payment confirmed: walls -->
+          <g data-s="1">
+            <rect x="120" y="190" width="280" height="100" fill="#F1ECE1"/>
+            <rect x="148" y="214" width="56" height="44" rx="2" fill="#3F5A60"/><rect x="316" y="214" width="56" height="44" rx="2" fill="#3F5A60"/>
+            <rect x="240" y="226" width="40" height="64" rx="2" fill="#5B3F2E"/>
+          </g>
+          <!-- 2 in production: trusses -->
+          <g data-s="2" stroke="#9CB7A6" stroke-width="3" fill="none" stroke-linejoin="round">
+            <path d="M90 192 L430 192 M90 192 L150 104 L370 104 L430 192 M150 104 L180 192 M200 104 L220 192 M200 104 L180 192 M260 104 L260 192 M320 104 L300 192 M320 104 L340 192 M370 104 L340 192"/>
+          </g>
+          <!-- 3 awaiting dispatch: sheets -->
+          <g data-s="3">
+            <path d="M90 194 L430 194 L370 104 L150 104 Z" fill="#0C4137"/>
+            <g stroke="#2C6B5C" stroke-width="2">
+              <line x1="160" y1="106" x2="110" y2="192"/><line x1="190" y1="106" x2="160" y2="192"/><line x1="220" y1="106" x2="205" y2="192"/><line x1="250" y1="106" x2="245" y2="192"/><line x1="280" y1="106" x2="285" y2="192"/><line x1="310" y1="106" x2="325" y2="192"/><line x1="340" y1="106" x2="370" y2="192"/><line x1="365" y1="110" x2="412" y2="192"/>
+            </g>
+          </g>
+          <!-- 4 out for delivery: truck -->
+          <g data-s="4" class="truck">
+            <rect x="8" y="246" width="78" height="34" rx="3" fill="#D9F8CE"/><rect x="86" y="256" width="26" height="24" rx="3" fill="#6FB43F"/><rect x="92" y="260" width="12" height="9" rx="1" fill="#0C4137"/>
+            <circle cx="28" cy="284" r="7" fill="#0A1F1A" stroke="#D9F8CE" stroke-width="2"/><circle cx="96" cy="284" r="7" fill="#0A1F1A" stroke="#D9F8CE" stroke-width="2"/>
+            <line x1="4" y1="250" x2="90" y2="250" stroke="#0C4137" stroke-width="3"/>
+          </g>
+          <!-- 5 installed / handed over -->
+          <g data-s="5">
+            <rect x="146" y="98" width="228" height="8" rx="2" fill="#6FB43F"/>
+            <rect x="84" y="190" width="352" height="7" rx="2" fill="#6FB43F"/>
+            <circle cx="452" cy="70" r="30" fill="#6FB43F"/><path d="M439 70 l9 9 l17 -19" fill="none" stroke="#08251F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>
+      </div>
+      <ol class="tsteps" data-t-steps>
+        <li>Order received</li><li>Payment confirmed</li><li>In production</li><li>Awaiting dispatch</li><li>Out for delivery</li><li>Installed / handed over</li>
+      </ol>
+      <div class="tdocs" data-t-docs hidden></div>
+      <div class="tvoice" data-t-voice hidden>
+        <div class="tvoice__bar">
+          <span>Something to tell us about this project?</span>
+          <div class="tvoice__btns">
+            <button type="button" data-voice="concern">Report a concern</button>
+            <button type="button" data-voice="comment">Send a comment</button>
+          </div>
+        </div>
+        <form class="tvoice__form" data-voice-form hidden novalidate>
+          <label for="tvMsg" data-voice-label>Your concern</label>
+          <textarea id="tvMsg" name="msg" rows="3" maxlength="2000" required></textarea>
+          <div class="tvoice__row">
+            <button class="btn btn--mint" type="submit">Send <span class="arr">→</span></button>
+            <button class="tvoice__cancel" type="button" data-voice-cancel>Cancel</button>
+          </div>
+        </form>
+        <p class="tvoice__msg" data-voice-msg role="status"></p>
+      </div>
+      <p class="tview__empty">Your progress appears here as soon as you look up your order.</p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__sheet" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="foot__top">
+      <div>
+        <p class="foot__kick">Do you have a building project?</p>
+        <p class="foot__big">Let's put a roof over it.</p>
+        <div class="foot__ctas">
+          <a class="btn btn--mint" href="contact.html">Book free inspection <span class="arr">→</span></a>
+          <a class="btn btn--line" href="https://wa.me/233249371945" target="_blank" rel="noopener">WhatsApp us</a>
+        </div>
+      </div>
+      <div class="soc">
+        <p class="soc__title">Follow our work</p>
+        <ul>
+        <li><a href="#facebook" target="_blank" rel="noopener" class="soc__a"><span class="soc__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></svg></span><span class="soc__name">Facebook</span></a></li>
+        <li><a href="#instagram" target="_blank" rel="noopener" class="soc__a"><span class="soc__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="f" cx="17.2" cy="6.8" r="1.1"/></svg></span><span class="soc__name">Instagram</span></a></li>
+        <li><a href="#linkedin" target="_blank" rel="noopener" class="soc__a"><span class="soc__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M4.5 9.2h3.3V20H4.5zM6.2 3.8a1.9 1.9 0 1 1 0 3.8 1.9 1.9 0 0 1 0-3.8ZM9.9 9.2h3.2v1.5c.5-.9 1.6-1.8 3.3-1.8 3.5 0 4.1 2.3 4.1 5.2V20h-3.3v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V20H9.9z"/></svg></span><span class="soc__name">LinkedIn</span></a></li>
+        <li><a href="#youtube" target="_blank" rel="noopener" class="soc__a"><span class="soc__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="f" d="m10 9 5 3-5 3z"/></svg></span><span class="soc__name">YouTube</span></a></li>
+        <li><a href="#tiktok" target="_blank" rel="noopener" class="soc__a"><span class="soc__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M16.3 3h-3.1v11.9a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.2a5.8 5.8 0 1 0 5 5.7V8.8a7 7 0 0 0 4 1.3V7a4 4 0 0 1-4.1-4Z"/></svg></span><span class="soc__name">TikTok</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__grid">
+      <div>
+        <img class="foot__logo" src="assets/img/logo-light.png" alt="Dophil Roofing Systems">
+        <p>Roofing sheets, tiles and steel structure made in Accra, designed and installed by our own teams since 2010.</p>
+      </div>
+      <div>
+        <h5>Visit</h5>
+        <ul><li>Mempeasem, Trinity Avenue</li><li>East Legon, Accra, Ghana</li><li><a href="https://maps.app.goo.gl/X8BqBvVmuHPPg6fL9" target="_blank" rel="noopener">Open in Maps</a></li></ul>
+      </div>
+      <div>
+        <h5>Call or WhatsApp</h5>
+        <ul><li><a href="tel:+233249371945">+233 24 937 1945</a></li><li><a href="tel:+233270039044">+233 27 003 9044</a></li><li><a href="tel:+233543661716">+233 54 366 1716</a></li></ul>
+      </div>
+      <div>
+        <h5>Email</h5>
+        <ul><li><a href="mailto:info@dophilroofingsystems.com">info@dophilroofingsystems.com</a></li><li><a href="mailto:sales@dophilroofingsystems.com">sales@dophilroofingsystems.com</a></li></ul>
+      </div>
+    </div>
+    <div class="foot__base">
+      <span>© <span data-year>2026</span> Dophil Roofing Systems Limited</span>
+      <nav aria-label="Footer"><a href="about.html">About</a><a href="solutions.html">Solutions</a><a href="projects.html">Projects</a><a href="pay-later.html">Roof Now, Pay Later</a><a href="track.html">Track my roof</a><a href="game.html">Beat the Rain</a><a href="cookies.html">Cookie policy</a><button type="button" class="foot__cc" data-cc-open>Cookie settings</button></nav>
+    </div>
+  </div>
+</footer>
+
+<!-- Cookie consent. The choice is kept in the first-party cookie "dophil_consent" for 12 months. -->
+<section class="cc" id="cc" aria-labelledby="ccTitle" hidden>
+  <h2 class="cc__title" id="ccTitle">Cookies on this site</h2>
+  <p class="cc__text">We use essential cookies to make this site work. With your permission, we also show YouTube videos and a Google map, and Google may set its own cookies. <a href="cookies.html">Read our cookie policy</a></p>
+  <div class="cc__prefs" id="ccPrefs" hidden>
+    <div class="cc__row">
+      <span><b>Essential</b><small>Remember your cookie choice and the roof you picked in the Roof Studio. Always on.</small></span>
+      <input type="checkbox" checked disabled aria-label="Essential cookies, always on">
+    </div>
+    <label class="cc__row" for="ccMedia">
+      <span><b>Videos and maps</b><small>Play YouTube videos and show our location on Google Maps. Google may set cookies when they load.</small></span>
+      <input type="checkbox" id="ccMedia">
+    </label>
+  </div>
+  <div class="cc__btns">
+    <button type="button" class="btn btn--mint" data-cc="all">Accept all</button>
+    <button type="button" class="btn btn--line" data-cc="essential">Essential only</button>
+    <button type="button" class="cc__more" data-cc="manage" aria-controls="ccPrefs" aria-expanded="false">Manage</button>
+  </div>
+</section>
+
+<button class="totop" id="totop" type="button" aria-label="Back to top">
+  <svg class="ring" viewBox="0 0 48 48" aria-hidden="true"><circle class="track" cx="24" cy="24" r="22"/><circle class="prog" cx="24" cy="24" r="22"/></svg>
+  <svg class="chev" viewBox="0 0 18 12" aria-hidden="true"><path d="M1.5 10.5 L9 2.5 L16.5 10.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>
+</button>
+
+<a class="wa" href="https://wa.me/233249371945" target="_blank" rel="noopener" aria-label="Chat with Dophil on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.9 1.9 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2 0 12 0 5.5 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></svg>
+</a>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>

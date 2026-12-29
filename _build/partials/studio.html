@@ -1,0 +1,98 @@
+<div class="studio rv" id="roofStudio">
+      <div class="studio__stage" id="stage">
+        <div class="studio__sun"></div>
+        <div class="studio__label"><small id="stLabelSmall">Selflock · Aluzinc 0.45</small><strong id="stLabel">Wine Red</strong></div>
+        <div class="studio__toggle" role="group" aria-label="Lighting">
+          <button type="button" data-light="day" aria-pressed="true">Day</button>
+          <button type="button" data-light="dusk" aria-pressed="false">Dusk</button>
+        </div>
+        <svg class="house" viewBox="50 60 700 580" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+          <defs>
+            <pattern id="ribs" patternUnits="userSpaceOnUse" width="18" height="400"></pattern>
+            <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+              <stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+              <stop offset="1" stop-color="#000" stop-opacity=".22"/>
+            </linearGradient>
+            <linearGradient id="eaveShade" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#000" stop-opacity=".28"/>
+              <stop offset="1" stop-color="#000" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" class="g1" stop-color="#7E9AA1"/>
+              <stop offset="1" class="g2" stop-color="#3F5A60"/>
+            </linearGradient>
+          </defs>
+          <!-- ground -->
+          <rect class="ground" x="-400" y="462" width="1600" height="200" fill="#C6D5BD"/>
+          <rect x="-400" y="462" width="1600" height="3" fill="#000" opacity=".06"/>
+          <!-- tree -->
+          <g class="tree" opacity=".95">
+            <rect x="712" y="352" width="8" height="112" fill="#5A4636"/>
+            <circle cx="716" cy="330" r="46" fill="#4E7A52"/><circle cx="690" cy="350" r="30" fill="#5F8B5F"/><circle cx="744" cy="352" r="28" fill="#456E49"/>
+          </g>
+          <g class="shrub"><ellipse cx="86" cy="458" rx="60" ry="22" fill="#5F8B5F"/><ellipse cx="128" cy="462" rx="34" ry="14" fill="#4E7A52"/></g>
+          <!-- walls -->
+          <rect class="wall" x="160" y="300" width="480" height="162" fill="#F1ECE1"/>
+          <rect class="wall2" x="320" y="318" width="160" height="144" fill="#E7E0D2"/>
+          <rect x="160" y="300" width="480" height="40" fill="url(#eaveShade)"/>
+          <rect x="150" y="452" width="500" height="10" fill="#D8D0BF"/>
+          <!-- windows + door -->
+          <g class="win">
+            <rect x="196" y="348" width="92" height="74" rx="3" fill="url(#glass)" stroke="#3A3A3A" stroke-width="3"/>
+            <line x1="242" y1="348" x2="242" y2="422" stroke="#3A3A3A" stroke-width="3"/>
+            <rect x="512" y="348" width="92" height="74" rx="3" fill="url(#glass)" stroke="#3A3A3A" stroke-width="3"/>
+            <line x1="558" y1="348" x2="558" y2="422" stroke="#3A3A3A" stroke-width="3"/>
+            <rect x="372" y="360" width="56" height="102" rx="2" fill="#5B3F2E"/>
+            <circle cx="418" cy="414" r="3" fill="#D9B36A"/>
+          </g>
+          <!-- main hip roof -->
+          <polygon class="roof-base" points="118,306 682,306 584,168 216,168" fill="#6A1F2A"/>
+          <polygon points="118,306 682,306 584,168 216,168" fill="url(#ribs)"/>
+          <polygon points="118,306 682,306 584,168 216,168" fill="url(#gloss)"/>
+          <polygon class="roof-hip" points="118,306 216,168 216,306" fill="#000" opacity=".14"/>
+          <polygon class="roof-hip" points="682,306 584,168 584,306" fill="#000" opacity=".2"/>
+          <!-- porch gable -->
+          <polygon class="roof-base" points="296,324 504,324 400,236" fill="#6A1F2A"/>
+          <polygon points="296,324 504,324 400,236" fill="url(#ribs)"/>
+          <polygon points="296,324 504,324 400,236" fill="url(#gloss)"/>
+          <!-- ridge, fascia, gutters -->
+          <rect class="trim" x="214" y="163" width="372" height="7" rx="2" fill="#3A1016"/>
+          <rect class="trim" x="112" y="304" width="576" height="8" rx="2" fill="#3A1016"/>
+          <rect class="trim" x="290" y="322" width="220" height="7" rx="2" fill="#3A1016"/>
+          <path class="trim-line" d="M296 324 L400 236 L504 324" fill="none" stroke="#3A1016" stroke-width="5" stroke-linejoin="round"/>
+          <rect class="trim" x="126" y="312" width="6" height="146" fill="#3A1016" opacity=".8"/>
+        </svg>
+        <div class="studio__section">
+          <span>Profile section</span>
+          <svg viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true"><path id="sectionPath" d="M0 34 H300"/></svg>
+        </div>
+      </div>
+
+      <div class="studio__panel">
+        <div class="studio__group">
+          <h4>Profile</h4>
+          <div class="chips" id="pickProfile" role="group" aria-label="Profile"></div>
+        </div>
+        <div class="studio__group">
+          <h4>Material <output id="matNote"></output></h4>
+          <div class="chips" id="pickMaterial" role="group" aria-label="Material"></div>
+        </div>
+        <div class="studio__group">
+          <h4>Gauge <output>mm</output></h4>
+          <div class="chips" id="pickGauge" role="group" aria-label="Gauge"></div>
+        </div>
+        <div class="studio__group">
+          <h4>Colour <output id="colName"></output></h4>
+          <div class="swatches" id="pickColour" role="group" aria-label="Colour"></div>
+        </div>
+        <dl class="specs">
+          <div><dt>Fixing</dt><dd id="spFix">—</dd></div>
+          <div><dt>Cover width</dt><dd id="spEw">—</dd></div>
+          <div><dt>Line capacity</dt><dd id="spCap">—</dd></div>
+        </dl>
+        <p class="studio__note" id="spNote"></p>
+        <a class="btn" href="contact.html" id="studioSend">Quote me this roof <span class="arr">→</span></a>
+        <p class="studio__fine">Colours on screen are a guide. Availability follows our current coil stock, so we confirm both at inspection.</p>
+      </div>
+    </div>

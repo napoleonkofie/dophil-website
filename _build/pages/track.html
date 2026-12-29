@@ -1,0 +1,27 @@
+<!--meta title="Track My Roof | Dophil Roofing Systems" desc="Follow your Dophil roof from order to handover. Enter your order or PFI number and the last 4 digits of your phone." nav="track" -->
+
+<section class="dark track-panel">
+  <div class="wrap tracker">
+    <div class="tracker__head">
+      <div>
+        <div class="crumb"><a href="index.html">Home</a><span>/</span><span>Track my roof</span></div>
+        <h1>Follow your roof from coil to completion</h1>
+      </div>
+      <p class="lede">Already a Dophil customer? Enter the order number from your PFI or receipt to see where your roof is right now.</p>
+    </div>
+    <form class="tform" data-tracker novalidate>
+      <div class="tform__top"><p class="tform__k">Step 1 · Your details</p><h2 class="tform__h">Look up your roof</h2></div>
+      <div class="field"><label for="tNum">Order or PFI number</label><input id="tNum" name="num" placeholder="e.g. DRS-2026-00452" autocomplete="off" required></div>
+      <div class="field"><label for="tPhone">Last 4 digits of your phone</label><input id="tPhone" name="phone" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off" required></div>
+      <div class="terr" role="alert"></div>
+      <button class="btn btn--mint" type="submit">Track my roof <span class="arr">→</span></button>
+      <p class="hint">We ask for your phone digits so only you can see your project. <a href="#" data-demo>See a sample project</a></p>
+    </form>
+    <div class="tlink" aria-hidden="true">
+      <svg viewBox="0 0 100 20" preserveAspectRatio="none"><line class="tlink__base" x1="0" y1="10" x2="100" y2="10"/><line class="tlink__flow" x1="0" y1="10" x2="100" y2="10"/></svg>
+      <span class="tlink__node"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+      <i class="tlink__dot"></i><i class="tlink__dot" style="--k:1"></i><i class="tlink__dot" style="--k:2"></i>
+    </div>
+    {{tview}}
+  </div>
+</section>
